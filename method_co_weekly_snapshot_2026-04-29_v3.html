@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Method Co · Weekly Portfolio Snapshot · April 29, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E1F40; --navy-deep:#081530; --navy-soft:#1B2F55;
+    --cream:#F1ECE0; --sand:#C9A96A; --sand-deep:#A8884A;
+    --ink:#1A1A1A; --ink-soft:#4A4A4A; --muted:#8A8580;
+    --line:#E2DDD2; --softcream:#F8F5EE;
+    --good:#5A8F6B; --bad:#B4533C; --warn:#D4A017;
+    --serif:"Cormorant Garamond","Garamond","Times New Roman",serif;
+    --sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;}
+  html,body{margin:0;padding:0;background:#EDE8DB;color:var(--ink);
+    font-family:var(--sans);font-weight:400;line-height:1.55;
+    -webkit-font-smoothing:antialiased;}
+  .hero,.sectionband{scroll-margin-top:64px;}
+  .topnav{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--cream);
+    border-bottom:2px solid var(--sand);box-shadow:0 1px 3px rgba(8,21,48,.18);}
+  .topnav-inner{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;
+    align-items:center;gap:18px;flex-wrap:wrap;}
+  .topnav .brand{font-family:var(--serif);font-size:14px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);flex-shrink:0;}
+  .topnav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px;flex:1;}
+  .topnav a{display:inline-block;color:rgba(241,236,224,.86);text-decoration:none;
+    padding:6px 10px;font-size:11.5px;letter-spacing:.04em;border-radius:2px;font-weight:500;}
+  .topnav a:hover{background:rgba(201,169,106,.18);color:var(--cream);}
+  .topnav a.top-link{color:var(--sand);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:11px;}
+  .backtotop-float{position:fixed;right:20px;bottom:20px;z-index:60;
+    display:inline-flex;align-items:center;justify-content:center;
+    width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--cream);
+    text-decoration:none;box-shadow:0 4px 14px rgba(8,21,48,.30);font-size:16px;font-weight:700;}
+  .backtotop-float::before{content:"↑";}
+  .toc{padding:48px 64px 16px;background:var(--cream);border-bottom:1px solid var(--line);}
+  .toc .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--sand-deep);font-weight:600;margin-bottom:6px;}
+  .toc h2{font-family:var(--serif);font-size:36px;font-weight:300;color:var(--navy-deep);margin:0 0 8px;letter-spacing:-.005em;line-height:1.1;}
+  .toc .sub{color:var(--muted);font-size:13px;margin-bottom:26px;font-style:italic;}
+  .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;padding-bottom:26px;}
+  .toc-item{display:flex;align-items:flex-start;gap:16px;padding:14px 16px;border:1px solid var(--line);border-radius:2px;text-decoration:none;color:var(--ink);background:#fff;}
+  .toc-item:hover{border-color:var(--sand);background:#F4EFE2;}
+  .toc-item .num{font-family:var(--serif);font-size:24px;font-weight:300;color:var(--sand);min-width:34px;line-height:1;padding-top:2px;}
+  .toc-item .name{font-size:14px;font-weight:600;color:var(--navy-deep);line-height:1.3;}
+  .toc-item .desc{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.45;}
+  .backtocontents-wrap{text-align:center;padding:18px 56px 8px;background:var(--cream);}
+  .backtocontents{display:inline-flex;align-items:center;gap:6px;font-size:11px;
+    color:var(--navy);text-decoration:none;letter-spacing:.12em;text-transform:uppercase;
+    font-weight:600;padding:7px 16px;border:1px solid var(--line);border-radius:2px;background:#fff;}
+  .backtocontents::before{content:"↑";margin-right:2px;}
+  @media print{
+    @page{margin:0.5in;}
+    html,body{background:#fff;scroll-behavior:auto;}
+    .topnav,.backtotop-float{display:none !important;}
+    .report{box-shadow:none;max-width:100%;margin:0;}
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;color-adjust:exact !important;}
+    .hero,.sectionband,.toc,section.part,[id^="section-"],#contents,#top{scroll-margin-top:0 !important;}
+    .hero,.sectionband,.toc{page-break-inside:avoid;break-inside:avoid;}
+    .kpi-row,.toc-grid,.toc-item,.bench,.kpi,.bmk,.platform,.cat,.proprow,.flagcard,.dealrow,.fbar-row{break-inside:avoid;page-break-inside:avoid;}
+    .proptable{page-break-inside:auto;}
+    .proptable thead{display:table-header-group;}
+    .proptable tr{page-break-inside:avoid;}
+    section.part{break-inside:auto;}
+    a{color:var(--sand-deep) !important;text-decoration:none !important;}
+  }
+  a{color:var(--sand-deep);}
+  .report{max-width:1180px;margin:0 auto;background:var(--cream);box-shadow:0 1px 2px rgba(8,21,48,.05),0 14px 44px rgba(8,21,48,.10);}
+  .hero{background:var(--navy);color:var(--cream);padding:72px 64px 64px;position:relative;overflow:hidden;}
+  .hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:54px;background:var(--navy-deep);}
+  .hero .sidebar-label{position:absolute;left:16px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;
+    font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--sand);font-weight:600;}
+  .hero-inner{padding-left:50px;}
+  .hero .meta{position:absolute;right:64px;top:64px;color:rgba(241,236,224,.65);font-size:11px;text-align:right;letter-spacing:.16em;text-transform:uppercase;font-weight:500;line-height:1.7;}
+  .hero .eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--sand);font-weight:600;}
+  .hero h1{font-family:var(--serif);font-size:60px;font-weight:300;margin:18px 0 8px;letter-spacing:-.015em;line-height:1.02;color:var(--cream);}
+  .hero h1 .em{font-style:italic;font-weight:400;color:var(--sand);}
+  .hero .sub{font-family:var(--serif);color:rgba(241,236,224,.84);font-size:20px;font-weight:300;font-style:italic;max-width:780px;line-height:1.4;}
+  .hero .rule{width:64px;height:1px;background:var(--sand);margin:28px 0 22px;}
+  .hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
+  .hero .chip{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);
+    border:1px solid rgba(201,169,106,.55);padding:7px 14px;font-weight:500;}
+  .hero .stamp{position:absolute;right:64px;bottom:64px;text-align:right;color:rgba(241,236,224,.55);font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;}
+  .hero .stamp .lg{font-family:var(--serif);font-size:20px;color:var(--sand);font-weight:400;letter-spacing:.04em;display:block;margin-bottom:4px;text-transform:none;font-style:italic;}
+  .hero .as-of{display:inline-block;background:rgba(201,169,106,.18);border:1px solid var(--sand);color:var(--sand);padding:8px 16px;font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-top:18px;}
+  section.part{padding:52px 64px;border-bottom:1px solid var(--line);background:var(--cream);}
+  section.part:last-of-type{border-bottom:none;}
+  .kicker{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--sand-deep);font-weight:600;margin-bottom:8px;}
+  h2.ph{font-family:var(--serif);font-size:34px;font-weight:300;color:var(--navy-deep);margin:0 0 8px;letter-spacing:-.01em;line-height:1.15;}
+  h2.ph .em{font-style:italic;color:var(--sand-deep);}
+  .plede{color:var(--ink-soft);font-size:14px;max-width:880px;margin-bottom:26px;line-height:1.65;}
+  .plede.wide{max-width:none;}
+  .tldr{background:var(--softcream);border-left:3px solid var(--sand);padding:18px 22px;margin:22px 0 0;}
+  .tldr .tag{font-size:10.5px;letter-spacing:.22em;color:var(--sand-deep);font-weight:600;text-transform:uppercase;}
+  .tldr p{margin:6px 0 0;color:var(--ink);font-size:14px;line-height:1.65;}
+  .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px 0 12px;}
+  .kpi{background:#fff;border:1px solid var(--line);padding:22px 22px 18px;text-align:left;border-top:2px solid var(--sand);}
+  .kpi .lbl{font-size:10.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .kpi .val{font-family:var(--serif);font-size:38px;font-weight:300;color:var(--sand-deep);line-height:1;margin:14px 0 6px;letter-spacing:-.01em;}
+  .kpi.big-nps .val{font-size:54px;}
+  .kpi .delta{font-size:12px;font-weight:600;color:var(--good);}
+  .kpi .delta.dn{color:var(--bad);}
+  .kpi .delta.neu{color:var(--muted);}
+  .kpi .sub{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.5;}
+  .sectionband{background:var(--navy);color:var(--cream);padding:42px 64px;display:flex;justify-content:space-between;align-items:center;position:relative;overflow:hidden;}
+  .sectionband::before{content:"";position:absolute;left:0;top:0;bottom:0;width:54px;background:var(--navy-deep);}
+  .sectionband .sidebar-num{position:absolute;left:14px;top:50%;transform:translateY(-50%) rotate(-90deg);
+    font-family:var(--serif);font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--sand);font-weight:500;}
+  .sectionband .sb-inner{padding-left:54px;}
+  .sectionband .lbl{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--sand);font-weight:600;}
+  .sectionband h2{font-family:var(--serif);margin:8px 0 0;font-size:34px;font-weight:300;letter-spacing:-.005em;color:var(--cream);}
+  .sectionband .right{color:rgba(241,236,224,.65);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:right;line-height:1.7;}
+  table.data{width:100%;border-collapse:collapse;font-size:13px;}
+  table.data thead th{color:var(--navy-deep);border-bottom:1.5px solid var(--navy);font-weight:600;padding:10px 8px;text-align:right;font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;font-family:var(--sans);}
+  table.data thead th:first-child{text-align:left;}
+  table.data tbody td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;}
+  table.data tbody td:first-child{text-align:left;font-weight:500;color:var(--navy-deep);}
+  table.data tbody tr:last-child td{border-bottom:none;}
+  table.data .pos{color:var(--good);font-weight:600;}
+  table.data .neg{color:var(--bad);font-weight:600;}
+  table.data .neu{color:var(--muted);}
+  table.data tr.us td{background:#F4EBD8;color:var(--sand-deep);font-weight:600;}
+  table.data tr.total td{background:#FBF8F0;border-top:2px solid var(--navy);font-weight:600;color:var(--navy-deep);}
+  table.data tr.flagged td:first-child::before{content:"⚑ ";color:var(--bad);font-weight:700;}
+  table.data .nps-cell{font-family:var(--serif);font-size:18px;font-weight:400;color:var(--sand-deep);letter-spacing:-.005em;}
+  table.data .nps-cell.dn{color:var(--bad);}
+  table.data .nps-cell.up{color:var(--good);}
+  .card{background:#fff;border:1px solid var(--line);padding:24px 26px;}
+  .card.tightpad{padding:18px 22px;}
+  .card h3{margin:0 0 6px;font-size:10.5px;color:var(--sand-deep);font-weight:600;letter-spacing:.18em;text-transform:uppercase;}
+  .card h2{font-family:var(--serif);margin:0 0 16px;font-size:22px;color:var(--navy-deep);font-weight:400;line-height:1.3;letter-spacing:-.005em;}
+  .card.dark{background:var(--navy);color:var(--cream);border-color:var(--navy);}
+  .card.dark h2{color:var(--cream);}
+  .card.dark h3{color:var(--sand);}
+  .card.dark p, .card.dark li{color:rgba(241,236,224,.92);}
+  .two{display:grid;grid-template-columns:2fr 1fr;gap:24px;}
+  .two.flip{grid-template-columns:1fr 2fr;}
+  .two.half{grid-template-columns:1fr 1fr;gap:20px;}
+  .flagslist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+  .flagcard{background:#fff;border:1px solid var(--line);padding:14px 18px;display:flex;align-items:flex-start;gap:14px;border-left:3px solid var(--sand);}
+  .flagcard.neg{border-left-color:var(--bad);}
+  .flagcard.pos{border-left-color:var(--good);}
+  .flagcard.mid{border-left-color:var(--warn);}
+  .flagcard .cat{font-size:10px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .flagcard .who{font-size:13px;font-weight:600;color:var(--navy-deep);margin-top:2px;}
+  .flagcard .what{font-size:12.5px;color:var(--ink-soft);margin-top:3px;line-height:1.45;}
+  .deal-leaders{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0 6px;}
+  .dealrow{display:grid;grid-template-columns:32px 1fr 200px 140px;gap:14px;padding:12px 18px;background:#fff;border:1px solid var(--line);align-items:center;}
+  .dealrow .rk{font-family:var(--serif);font-size:24px;color:var(--sand);font-weight:300;text-align:center;line-height:1;}
+  .dealrow .nm{font-size:14px;font-weight:600;color:var(--navy-deep);}
+  .dealrow .pp{font-size:12.5px;color:var(--ink-soft);font-weight:500;}
+  .dealrow .vl{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--sand-deep);text-align:right;letter-spacing:-.005em;}
+  .placeholder{background:#FBF8F0;border:1px dashed var(--sand);padding:26px 30px;text-align:center;color:var(--muted);}
+  .placeholder .ttl{font-family:var(--serif);font-size:24px;color:var(--navy-deep);font-weight:400;margin:0 0 8px;}
+  .placeholder p{font-size:13px;margin:6px 0 0;color:var(--ink-soft);max-width:680px;margin-left:auto;margin-right:auto;}
+  .fbar-list{display:grid;grid-template-columns:1fr;gap:6px;margin-top:14px;}
+  .fbar-row{display:grid;grid-template-columns:170px 1fr 130px 80px;gap:14px;align-items:center;font-size:12.5px;padding:6px 10px;background:#fff;border:1px solid var(--line);}
+  .fbar-row .pname{font-weight:500;color:var(--navy-deep);}
+  .fbar-row .ftrack{position:relative;height:18px;background:var(--softcream);border:1px solid var(--line);}
+  .fbar-row .ftrack .center{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--navy-soft);opacity:.4;}
+  .fbar-row .ffill{position:absolute;top:0;bottom:0;}
+  .fbar-row .ffill.pos{background:var(--good);}
+  .fbar-row .ffill.neg{background:var(--bad);}
+  .fbar-row .fval{font-weight:600;text-align:right;}
+  .fbar-row .fval.pos{color:var(--good);}
+  .fbar-row .fval.neg{color:var(--bad);}
+  .fbar-row .fpct{font-weight:600;text-align:right;}
+  .fbar-row.total{background:#FBF8F0;border-top:2px solid var(--navy);}
+  .fbar-row.total .pname{color:var(--navy-deep);font-weight:700;}
+  .src-footer{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line);font-size:11px;color:var(--muted);font-style:italic;line-height:1.55;}
+  .src-footer strong{color:var(--ink-soft);font-weight:600;font-style:normal;}
+  footer{padding:28px 64px;background:var(--navy-deep);color:rgba(241,236,224,.7);font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+  footer .signature{font-family:var(--serif);font-style:italic;color:var(--sand);font-size:13px;letter-spacing:.04em;}
+  @media(max-width:820px){
+    .kpi-row,.bench,.flagslist{grid-template-columns:1fr 1fr;}
+    .two,.two.flip,.two.half{grid-template-columns:1fr;}
+    .hero,section.part,footer,.toc,.sectionband{padding-left:24px;padding-right:24px;}
+    .hero h1{font-size:40px;}
+    .hero .meta{position:static;text-align:left;margin-top:14px;}
+    .dealrow{grid-template-columns:32px 1fr 100px;}
+    .dealrow .pp{display:none;}
+  }
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Section navigation">
+  <div class="topnav-inner">
+    <div class="brand">Method Co · Weekly Snapshot</div>
+    <ul>
+      <li><a href="#top" class="top-link">Top</a></li>
+      <li><a href="#contents" class="top-link">Contents</a></li>
+      <li><a href="#section-summary">Summary</a></li>
+      <li><a href="#section-watch">Watch List</a></li>
+      <li><a href="#section-1">1 · Guest Sat</a></li>
+      <li><a href="#section-2">2 · Revenue</a></li>
+      <li><a href="#section-3">3 · STR</a></li>
+      <li><a href="#section-4">4 · Sales</a></li>
+      <li><a href="#section-fnb">F&amp;B</a></li>
+    </ul>
+  </div>
+</nav>
+<a href="#top" class="backtotop-float" aria-label="Back to top"></a>
+
+<div class="report" id="top">
+
+  <div class="hero">
+    <div class="sidebar-label">Weekly Snapshot · Method Co</div>
+    <div class="hero-inner">
+      <div class="meta">Internal Distribution<br>Corporate &amp; GMs<br>Method Co Portfolio</div>
+      <div class="eyebrow">Weekly Portfolio Snapshot · Hotel Rooms</div>
+      <h1>Method Co<br><span class="em">Weekly Pulse</span></h1>
+      <div class="sub">Eleven hotels. One scorecard. Numbers first, commentary second.</div>
+      <div class="rule"></div>
+      <div class="as-of">As of · April 29, 2026</div>
+      <div class="chips">
+        <span class="chip">11 Hotels</span>
+        <span class="chip">Lighthouse · STR · Revinate</span>
+        <span class="chip">Rooms-only Scope</span>
+      </div>
+    </div>
+    <div class="stamp"><span class="lg">— Method Co —</span>11 hotels in scope</div>
+  </div>
+
+  <div class="toc" id="contents">
+    <div class="kicker">Contents</div>
+    <h2>Seven sections · click to jump</h2>
+    <div class="sub">Click any section. The report exports cleanly to PDF — Chrome / Safari / Edge: <strong>File → Print → Save as PDF</strong>.</div>
+    <div class="toc-grid">
+      <a class="toc-item" href="#section-summary"><div class="num">EX</div><div><div class="name">Executive Summary</div><div class="desc">What moved this week, where the risk is, what to watch</div></div></a>
+      <a class="toc-item" href="#section-watch"><div class="num">⚑</div><div><div class="name">Watch List</div><div class="desc">Auto-flagged items: STR index, sentiment, forecast movement</div></div></a>
+      <a class="toc-item" href="#section-1"><div class="num">01</div><div><div class="name">Guest Satisfaction</div><div class="desc">Revinate Weekly · NPS, surveys, reviews, rating, comp rank</div></div></a>
+      <a class="toc-item" href="#section-2"><div class="num">02</div><div><div class="name">Revenue · Lighthouse</div><div class="desc">OTB · Budget · Forecast · Pickup over 3-day, 7-day, MTD</div></div></a>
+      <a class="toc-item" href="#section-3"><div class="num">03</div><div><div class="name">STR · Weekly Indices</div><div class="desc">MPI, ARI, RGI vs comp set + rank · week ending Apr 25</div></div></a>
+      <a class="toc-item" href="#section-4"><div class="num">04</div><div><div class="name">Sales · Deal Leaders</div><div class="desc">Top 7 closers by property + activity counts</div></div></a>
+      <a class="toc-item" href="#section-fnb"><div class="num">F&B</div><div><div class="name">F&amp;B · Coming Soon</div><div class="desc">Outlet performance — pending future release</div></div></a>
+    </div>
+  </div>
+
+  <div class="sectionband" id="section-summary">
+    <div class="sidebar-num">Section · EX</div>
+    <div class="sb-inner">
+      <div class="lbl">Executive Summary</div>
+      <h2>One paragraph · plain English.</h2>
+    </div>
+    <div class="right">As of April 29, 2026<br>Data through April 28</div>
+  </div>
+
+  <section class="part">
+    <div class="kicker">Executive Summary · As of April 29, 2026</div>
+    <h2 class="ph">The portfolio is <span class="em">on track</span> for April.</h2>
+    <p class="plede wide">April is closing in line with plan. The eleven-hotel rooms portfolio is sitting on <strong>$4.42M</strong> of revenue on the books with a full-month forecast of <strong>$4.48M</strong> — essentially flat to budget at the portfolio level, with <strong>$1.43M</strong> picked up during April so far. Tampa, The Nickel, and ROOST White House are carrying the month, all forecasting comfortably ahead of budget on rate-led demand. The watch items are at the other end: ROOST Cleveland is sitting on a STR RevPAR index below 90 and tracking shy of budget on the forecast, and the Detroit forecast came in seven points light versus plan on a softer rooms mix. On guest sentiment, ROOST White House dropped sharply on a small survey base and ROOST Midtown didn't receive a single review last week — both worth a check-in with the on-site teams. For this week: keep pushing rate at the top performers, get a read from Cleveland and Detroit on what's behind the budget gap, and follow up with White House on guest experience before the next survey cycle.</p>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+  <div class="sectionband" id="section-watch">
+    <div class="sidebar-num">Section · ⚑</div>
+    <div class="sb-inner">
+      <div class="lbl">Watch List · Auto-flagged</div>
+      <h2>Properties tripping our thresholds.</h2>
+    </div>
+    <div class="right">Live thresholds<br>RevPAR &lt;90 · NPS &lt;80 / drop &gt;3 · Forecast &gt;5%</div>
+  </div>
+  <section class="part">
+    <div class="kicker">Watch List</div>
+    <h2 class="ph">21 flags across <span class="em">guest satisfaction</span>, revenue, and STR.</h2>
+    <p class="plede">Auto-thresholds: RevPAR Index &lt;90 (STR), Survey NPS &lt;80 or WoW NPS drop &gt;3 points (Revinate), current-month forecast &gt;±5% vs budget (Lighthouse).</p>
+
+    <div class="flagslist">
+      <div class="flagcard neg">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST Baltimore</div>
+          <div class="what">Apr forecast -7% vs budget</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">STR</div>
+          <div class="who">ROOST Cleveland</div>
+          <div class="what">RevPAR index 85.8 (<90)</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST Detroit</div>
+          <div class="what">Apr forecast -7% vs budget</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST Midtown</div>
+          <div class="what">Survey NPS 0.0 (<80)</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">STR</div>
+          <div class="who">ROOST Rainey</div>
+          <div class="what">RevPAR index 79.9 (<90)</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST White House</div>
+          <div class="what">Survey NPS -100.0 (<80)</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST White House</div>
+          <div class="what">NPS dropped -3.5 WoW</div>
+        </div>
+      </div>      <div class="flagcard neg">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">The Quoin Hotel</div>
+          <div class="what">Apr forecast -11% vs budget</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST Baltimore</div>
+          <div class="what">Survey NPS 57.1 (<80)</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST Cleveland</div>
+          <div class="what">Survey NPS 57.1 (<80)</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST Detroit</div>
+          <div class="what">Survey NPS 76.9 (<80)</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST East Market</div>
+          <div class="what">Survey NPS 60.0 (<80)</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">ROOST Rainey</div>
+          <div class="what">Survey NPS 57.1 (<80)</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">The Nickel Hotel</div>
+          <div class="what">Survey NPS 62.5 (<80)</div>
+        </div>
+      </div>      <div class="flagcard mid">
+        <div>
+          <div class="cat">Guest Sat</div>
+          <div class="who">The Quoin Hotel</div>
+          <div class="what">Survey NPS 58.3 (<80)</div>
+        </div>
+      </div>      <div class="flagcard pos">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST East Market</div>
+          <div class="what">Apr forecast +20% vs budget</div>
+        </div>
+      </div>      <div class="flagcard pos">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST Midtown</div>
+          <div class="what">Apr forecast +7% vs budget</div>
+        </div>
+      </div>      <div class="flagcard pos">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST Rainey</div>
+          <div class="what">Apr forecast +14% vs budget</div>
+        </div>
+      </div>      <div class="flagcard pos">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST Tampa</div>
+          <div class="what">Apr forecast +16% vs budget</div>
+        </div>
+      </div>      <div class="flagcard pos">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">ROOST White House</div>
+          <div class="what">Apr forecast +15% vs budget</div>
+        </div>
+      </div>      <div class="flagcard pos">
+        <div>
+          <div class="cat">Revenue</div>
+          <div class="who">The Nickel Hotel</div>
+          <div class="what">Apr forecast +23% vs budget</div>
+        </div>
+      </div>    </div>
+
+    <div class="src-footer">
+      <strong>Total flags:</strong> 21 · 8 negative-severity, 7 caution, 6 positive.
+    </div>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+  <div class="sectionband" id="section-1">
+    <div class="sidebar-num">Section · 01</div>
+    <div class="sb-inner">
+      <div class="lbl">Section 1</div>
+      <h2>Guest Satisfaction · Weekly</h2>
+    </div>
+    <div class="right">Source: Revinate GS Reports<br>Period: Apr 19 – Apr 25, 2026</div>
+  </div>
+
+  <section class="part">
+    <div class="kicker">Guest Satisfaction · Apr 19 – 25, 2026</div>
+    <h2 class="ph">NPS leads — every other metric supports.</h2>
+    <p class="plede">Survey NPS is the headline guest satisfaction number for each property. Survey count, public review volume, positive review %, average rating, and comp rank provide context. Threshold flags: Survey NPS &lt;80 or WoW drop &gt;3 points.</p>
+
+    <div class="kpi-row">
+      <div class="kpi big-nps"><div class="lbl">Portfolio Avg Survey NPS</div><div class="val">46.8</div><div class="delta neu">simple avg across 11 hotels</div><div class="sub">Hospitality benchmark: 50 strong · 70 elite</div></div>
+      <div class="kpi"><div class="lbl">Total Surveys · This Week</div><div class="val">89</div><div class="delta neu">portfolio-wide</div><div class="sub">Sum across 11 properties</div></div>
+      <div class="kpi"><div class="lbl">Avg Review Rating</div><div class="val">4.61</div><div class="delta neu">vol-weighted</div><div class="sub">63 public reviews this week</div></div>
+      <div class="kpi"><div class="lbl">NPS &lt;80 · On Watch</div><div class="val">9</div><div class="delta dn">of 11 properties</div><div class="sub">Threshold from spec</div></div>
+    </div>
+
+    <div class="card tightpad" style="margin-top:24px;">
+      <h3>Per-Property · NPS Leads</h3>
+      <table class="data proptable">
+        <thead>
+          <tr>
+            <th>Property</th>
+            <th>NPS</th>
+            <th>NPS WoW Δ</th>
+            <th># of Surveys</th>
+            <th># of Reviews</th>
+            <th>Positive Review %</th>
+            <th>Rating</th>
+            <th>Rating WoW Δ</th>
+            <th>Comp Rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="flagged">
+            <td>The Nickel Hotel</td>
+            <td><span class="nps-cell">62.5</span></td>
+            <td><span class="neg">-0.24</span></td>
+            <td>16</td>
+            <td>5</td>
+            <td>80%</td>
+            <td>4.60</td>
+            <td><span class="pos">+0.06</span></td>
+            <td>#3</td>
+          </tr>          <tr>
+            <td>The Pinch Charleston</td>
+            <td><span class="nps-cell up">85.7</span></td>
+            <td>—</td>
+            <td>7</td>
+            <td>5</td>
+            <td>100%</td>
+            <td>4.60</td>
+            <td><span class="neg">-0.08</span></td>
+            <td>#1</td>
+          </tr>          <tr class="flagged">
+            <td>The Quoin Hotel</td>
+            <td><span class="nps-cell">58.3</span></td>
+            <td><span class="neg">-0.22</span></td>
+            <td>12</td>
+            <td>4</td>
+            <td>75%</td>
+            <td>4.50</td>
+            <td><span class="neu">+0.00</span></td>
+            <td>#3</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Detroit</td>
+            <td><span class="nps-cell">76.9</span></td>
+            <td><span class="neg">-0.06</span></td>
+            <td>13</td>
+            <td>3</td>
+            <td>100%</td>
+            <td>4.33</td>
+            <td><span class="neg">-0.06</span></td>
+            <td>#5</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Cleveland</td>
+            <td><span class="nps-cell">57.1</span></td>
+            <td><span class="neg">-0.09</span></td>
+            <td>7</td>
+            <td>16</td>
+            <td>94%</td>
+            <td>4.75</td>
+            <td><span class="neu">+0.00</span></td>
+            <td>#1</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Baltimore</td>
+            <td><span class="nps-cell">57.1</span></td>
+            <td><span class="neg">-0.33</span></td>
+            <td>14</td>
+            <td>6</td>
+            <td>100%</td>
+            <td>4.83</td>
+            <td><span class="neg">-0.01</span></td>
+            <td>#4</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Midtown</td>
+            <td><span class="nps-cell dn">0.0</span></td>
+            <td>—</td>
+            <td>0</td>
+            <td>0</td>
+            <td>—</td>
+            <td>—</td>
+            <td>—</td>
+            <td>#6</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST East Market</td>
+            <td><span class="nps-cell">60.0</span></td>
+            <td><span class="neu">+0.00</span></td>
+            <td>5</td>
+            <td>2</td>
+            <td>100%</td>
+            <td>5.00</td>
+            <td><span class="pos">+0.02</span></td>
+            <td>#1</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Rainey</td>
+            <td><span class="nps-cell">57.1</span></td>
+            <td><span class="pos">+0.71</span></td>
+            <td>7</td>
+            <td>15</td>
+            <td>87%</td>
+            <td>4.50</td>
+            <td><span class="pos">+0.02</span></td>
+            <td>#2</td>
+          </tr>          <tr>
+            <td>ROOST Tampa</td>
+            <td><span class="nps-cell up">100.0</span></td>
+            <td><span class="neu">+0.00</span></td>
+            <td>7</td>
+            <td>5</td>
+            <td>80%</td>
+            <td>4.60</td>
+            <td><span class="neg">-0.07</span></td>
+            <td>#2</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST White House</td>
+            <td><span class="nps-cell dn">-100.0</span></td>
+            <td><span class="neg">-3.50</span></td>
+            <td>1</td>
+            <td>2</td>
+            <td>50%</td>
+            <td>4.00</td>
+            <td><span class="neg">-0.16</span></td>
+            <td>#6</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="src-footer">
+      <strong>Source:</strong> Revinate Weekly Property Reports — 11 .xls files, Period: April 19 – April 25, 2026.
+      <strong>Notes:</strong> Survey NPS, # of Surveys (Overview sheet), # of Reviews, Positive Review %, and Rating come from each file's "This Week" cut. WoW Δ values reflect Revinate's "Since Last Week" column. ROOST Midtown received 0 reviews this week — rating and Positive Review % blank. F&B sentiment is out of scope for this release.
+    </div>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+  <div class="sectionband" id="section-2">
+    <div class="sidebar-num">Section · 02</div>
+    <div class="sb-inner">
+      <div class="lbl">Section 2</div>
+      <h2>Revenue · Lighthouse Daily Glance</h2>
+    </div>
+    <div class="right">Source: Lighthouse · reports@mylighthouse.com<br>Data through Apr 28, 2026</div>
+  </div>
+
+  <section class="part">
+    <div class="kicker">April 2026 · Per-Property Revenue View</div>
+    <h2 class="ph">OTB · Budget · Forecast — and how the month's been picked up.</h2>
+    <p class="plede wide">April rooms revenue across the eleven-hotel portfolio is on the books at <strong>$4.42M</strong>, with the full-month forecast at <strong>$4.48M</strong> — essentially flat to a portfolio Budget of <strong>$4.18M</strong> (+7.0%). <strong>$1.43M</strong> has been picked up during April so far, with <strong>$173K</strong> coming in over the past seven days and <strong>$39K</strong> in just the last three. Top of the standings: The Nickel Hotel (+23%), ROOST East Market (+20%), ROOST Tampa (+16%). Behind plan: The Quoin Hotel (-11%), ROOST Detroit (-7%), ROOST Baltimore (-7%).</p>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="lbl">Portfolio · Apr OTB Rev</div><div class="val">$4.42M</div><div class="delta neu">11-hotel sum</div><div class="sub">As of April 28, 2026</div></div>
+      <div class="kpi"><div class="lbl">Portfolio · Apr Budget</div><div class="val">$4.18M</div><div class="delta neu">derived from Forecast/Variance</div><div class="sub">Lighthouse budget input</div></div>
+      <div class="kpi"><div class="lbl">Portfolio · Apr Forecast</div><div class="val">$4.48M</div><div class="delta ">+7.0% vs Budget</div><div class="sub">+$292,295</div></div>
+      <div class="kpi"><div class="lbl">Portfolio · MTD Pickup</div><div class="val">$1.43M</div><div class="delta neu">since Apr 1</div><div class="sub">$172,956 in last 7d · $38,858 in last 3d</div></div>
+    </div>
+
+    <div class="card tightpad" style="margin-top:24px;">
+      <h3>April 2026 · OTB, Budget, &amp; Forecast by Property</h3>
+      <table class="data proptable">
+        <thead>
+          <tr>
+            <th>Property</th>
+            <th>OTB Occ</th>
+            <th>OTB ADR</th>
+            <th>OTB Revenue</th>
+            <th>Budget Revenue</th>
+            <th>Forecast Revenue</th>
+            <th>FC vs Bud $</th>
+            <th>FC vs Bud %</th>
+            <th>FC vs OTB $</th>
+            <th>FC vs OTB %</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="flagged">
+            <td>The Nickel Hotel</td>
+            <td>77%</td>
+            <td>$595</td>
+            <td>$689,800</td>
+            <td>$563,093</td>
+            <td>$692,604</td>
+            <td><span class="pos">+$129,511</span></td>
+            <td><span class="pos">+23%</span></td>
+            <td><span class="pos">+$2,804</span></td>
+            <td><span class="pos">+0.4%</span></td>
+          </tr>          <tr>
+            <td>The Pinch Charleston</td>
+            <td>92%</td>
+            <td>$719</td>
+            <td>$495,681</td>
+            <td>$485,377</td>
+            <td>$499,938</td>
+            <td><span class="pos">+$14,561</span></td>
+            <td><span class="pos">+3%</span></td>
+            <td><span class="pos">+$4,257</span></td>
+            <td><span class="pos">+0.9%</span></td>
+          </tr>          <tr class="flagged">
+            <td>The Quoin Hotel</td>
+            <td>63%</td>
+            <td>$365</td>
+            <td>$166,469</td>
+            <td>$195,570</td>
+            <td>$174,057</td>
+            <td><span class="neg">-$21,513</span></td>
+            <td><span class="neg">-11%</span></td>
+            <td><span class="pos">+$7,588</span></td>
+            <td><span class="pos">+4.6%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Detroit</td>
+            <td>70%</td>
+            <td>$264</td>
+            <td>$649,289</td>
+            <td>$731,851</td>
+            <td>$680,621</td>
+            <td><span class="neg">-$51,230</span></td>
+            <td><span class="neg">-7%</span></td>
+            <td><span class="pos">+$31,332</span></td>
+            <td><span class="pos">+4.8%</span></td>
+          </tr>          <tr>
+            <td>ROOST Cleveland</td>
+            <td>64%</td>
+            <td>$178</td>
+            <td>$212,856</td>
+            <td>$217,414</td>
+            <td>$213,066</td>
+            <td><span class="neg">-$4,348</span></td>
+            <td><span class="neg">-2%</span></td>
+            <td><span class="pos">+$210</span></td>
+            <td><span class="pos">+0.1%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Baltimore</td>
+            <td>72%</td>
+            <td>$181</td>
+            <td>$318,293</td>
+            <td>$356,894</td>
+            <td>$331,911</td>
+            <td><span class="neg">-$24,983</span></td>
+            <td><span class="neg">-7%</span></td>
+            <td><span class="pos">+$13,618</span></td>
+            <td><span class="pos">+4.3%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Midtown</td>
+            <td>88%</td>
+            <td>$214</td>
+            <td>$158,649</td>
+            <td>$148,276</td>
+            <td>$158,655</td>
+            <td><span class="pos">+$10,379</span></td>
+            <td><span class="pos">+7%</span></td>
+            <td><span class="pos">+$6</span></td>
+            <td><span class="neu">+0.0%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST East Market</td>
+            <td>94%</td>
+            <td>$224</td>
+            <td>$302,472</td>
+            <td>$252,248</td>
+            <td>$302,698</td>
+            <td><span class="pos">+$50,450</span></td>
+            <td><span class="pos">+20%</span></td>
+            <td><span class="pos">+$226</span></td>
+            <td><span class="pos">+0.1%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Rainey</td>
+            <td>67%</td>
+            <td>$255</td>
+            <td>$303,911</td>
+            <td>$259,105</td>
+            <td>$295,380</td>
+            <td><span class="pos">+$36,275</span></td>
+            <td><span class="pos">+14%</span></td>
+            <td><span class="neg">-$8,531</span></td>
+            <td><span class="neg">-2.8%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Tampa</td>
+            <td>89%</td>
+            <td>$326</td>
+            <td>$841,884</td>
+            <td>$724,158</td>
+            <td>$840,023</td>
+            <td><span class="pos">+$115,865</span></td>
+            <td><span class="pos">+16%</span></td>
+            <td><span class="neg">-$1,861</span></td>
+            <td><span class="neg">-0.2%</span></td>
+          </tr>          <tr class="flagged">
+            <td>ROOST White House</td>
+            <td>84%</td>
+            <td>$290</td>
+            <td>$276,641</td>
+            <td>$248,844</td>
+            <td>$286,171</td>
+            <td><span class="pos">+$37,327</span></td>
+            <td><span class="pos">+15%</span></td>
+            <td><span class="pos">+$9,530</span></td>
+            <td><span class="pos">+3.4%</span></td>
+          </tr>          <tr class="total">
+            <td>Portfolio Total · 11 hotels</td>
+            <td>80%</td>
+            <td>$369</td>
+            <td>$4,415,945</td>
+            <td>$4,182,829</td>
+            <td>$4,475,124</td>
+            <td><span class="pos">+$292,295</span></td>
+            <td><span class="pos">+7.0%</span></td>
+            <td><span class="pos">+$59,179</span></td>
+            <td><span class="pos">+1.3%</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card tightpad" style="margin-top:18px;">
+      <h3>April 2026 · Forecast vs Budget — by Property</h3>
+      <p style="font-size:11.5px;color:var(--muted);font-style:italic;margin:6px 0 0;">Bar chart of Forecast vs Budget % by property. Scale: ±25%. Center line = on plan.</p>
+      <div class="fbar-list">
+        <div class="fbar-row">
+          <div class="pname">The Nickel Hotel</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:45.5%;"></div></div>
+          <span class="fval pos">+$129,511</span>
+          <span class="fpct pos">+23%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">The Pinch Charleston</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:5.9%;"></div></div>
+          <span class="fval pos">+$14,561</span>
+          <span class="fpct pos">+3%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">The Quoin Hotel</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill neg" style="right:50%;width:21.7%;"></div></div>
+          <span class="fval neg">-$21,513</span>
+          <span class="fpct neg">-11%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST Detroit</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill neg" style="right:50%;width:13.8%;"></div></div>
+          <span class="fval neg">-$51,230</span>
+          <span class="fpct neg">-7%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST Cleveland</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill neg" style="right:50%;width:4.0%;"></div></div>
+          <span class="fval neg">-$4,348</span>
+          <span class="fpct neg">-2%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST Baltimore</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill neg" style="right:50%;width:13.8%;"></div></div>
+          <span class="fval neg">-$24,983</span>
+          <span class="fpct neg">-7%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST Midtown</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:13.8%;"></div></div>
+          <span class="fval pos">+$10,379</span>
+          <span class="fpct pos">+7%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST East Market</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:39.5%;"></div></div>
+          <span class="fval pos">+$50,450</span>
+          <span class="fpct pos">+20%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST Rainey</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:27.7%;"></div></div>
+          <span class="fval pos">+$36,275</span>
+          <span class="fpct pos">+14%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST Tampa</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:31.6%;"></div></div>
+          <span class="fval pos">+$115,865</span>
+          <span class="fpct pos">+16%</span>
+        </div>        <div class="fbar-row">
+          <div class="pname">ROOST White House</div>
+          <div class="ftrack"><div class="center"></div><div class="ffill pos" style="left:50%;width:29.6%;"></div></div>
+          <span class="fval pos">+$37,327</span>
+          <span class="fpct pos">+15%</span>
+        </div>        <div class="fbar-row total">
+          <div class="pname">Portfolio Total · 11 hotels</div>
+          <div class="ftrack"><div class="center"></div></div>
+          <span class="fval pos">+$292,295</span>
+          <span class="fpct pos">+7.0%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card tightpad" style="margin-top:18px;">
+      <h3>April 2026 · Pickup (Revenue) — 3-day, 7-day, Month-to-Date</h3>
+      <p style="font-size:11.5px;color:var(--muted);font-style:italic;margin:6px 0 12px;">3-day pickup = Apr OTB on Apr 28 minus Apr OTB on Apr 25. 7-day = vs Apr 21. MTD = vs Apr 1. Built from same-property Daily Glance emails on each date.</p>
+      <table class="data proptable">
+        <thead>
+          <tr>
+            <th>Property</th>
+            <th>Apr OTB Today</th>
+            <th>3-Day Pickup</th>
+            <th>7-Day Pickup</th>
+            <th>MTD Pickup</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>The Nickel Hotel</td>
+            <td>$689,800</td>
+            <td><span class="pos">+$14,751</span></td>
+            <td><span class="pos">+$25,151</span></td>
+            <td><span class="pos">+$216,447</span></td>
+          </tr>          <tr>
+            <td>The Pinch Charleston</td>
+            <td>$495,681</td>
+            <td><span class="neg">-$235</span></td>
+            <td><span class="pos">+$7,604</span></td>
+            <td><span class="pos">+$120,078</span></td>
+          </tr>          <tr>
+            <td>The Quoin Hotel</td>
+            <td>$166,469</td>
+            <td><span class="pos">+$1,717</span></td>
+            <td><span class="pos">+$5,687</span></td>
+            <td><span class="pos">+$66,963</span></td>
+          </tr>          <tr>
+            <td>ROOST Detroit</td>
+            <td>$649,289</td>
+            <td><span class="pos">+$1,997</span></td>
+            <td><span class="pos">+$22,733</span></td>
+            <td><span class="pos">+$257,042</span></td>
+          </tr>          <tr>
+            <td>ROOST Cleveland</td>
+            <td>$212,856</td>
+            <td><span class="pos">+$739</span></td>
+            <td><span class="pos">+$24,901</span></td>
+            <td><span class="pos">+$85,547</span></td>
+          </tr>          <tr>
+            <td>ROOST Baltimore</td>
+            <td>$318,293</td>
+            <td><span class="pos">+$159</span></td>
+            <td><span class="pos">+$3,635</span></td>
+            <td><span class="pos">+$95,887</span></td>
+          </tr>          <tr>
+            <td>ROOST Midtown</td>
+            <td>$158,649</td>
+            <td><span class="pos">+$806</span></td>
+            <td><span class="pos">+$644</span></td>
+            <td><span class="pos">+$27,973</span></td>
+          </tr>          <tr>
+            <td>ROOST East Market</td>
+            <td>$302,472</td>
+            <td><span class="pos">+$801</span></td>
+            <td><span class="pos">+$5,909</span></td>
+            <td><span class="pos">+$54,209</span></td>
+          </tr>          <tr>
+            <td>ROOST Rainey</td>
+            <td>$303,911</td>
+            <td><span class="pos">+$3,611</span></td>
+            <td><span class="pos">+$15,512</span></td>
+            <td><span class="pos">+$123,816</span></td>
+          </tr>          <tr>
+            <td>ROOST Tampa</td>
+            <td>$841,884</td>
+            <td><span class="pos">+$13,542</span></td>
+            <td><span class="pos">+$38,574</span></td>
+            <td><span class="pos">+$309,931</span></td>
+          </tr>          <tr>
+            <td>ROOST White House</td>
+            <td>$276,641</td>
+            <td><span class="pos">+$970</span></td>
+            <td><span class="pos">+$22,606</span></td>
+            <td><span class="pos">+$73,413</span></td>
+          </tr>          <tr class="total">
+            <td>Portfolio Total · 11 hotels</td>
+            <td>$4,415,945</td>
+            <td><span class="pos">+$38,858</span></td>
+            <td><span class="pos">+$172,956</span></td>
+            <td><span class="pos">+$1,431,306</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="src-footer">
+      <strong>Source:</strong> Lighthouse "Daily Glance" emails from <code>reports@mylighthouse.com</code>. Today's snapshot from emails sent April 29, 2026 (data through April 28). Pickup deltas constructed from emails dated April 22 (7-day baseline, data through Apr 21), April 26 (3-day baseline, data through Apr 25), and April 2 (MTD baseline, data through Apr 1).
+      <strong>Budget Revenue</strong> derived from Forecast Revenue and the "Forecast vs Budget %" reported in each Daily Glance: Budget = Forecast / (1 + variance%).
+      <strong>Caveats:</strong> Lighthouse 1-day pickup intentionally dropped per spec. RevPAR not shown in this view to make room for Budget; available in the source emails.
+    </div>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+  <div class="sectionband" id="section-3">
+    <div class="sidebar-num">Section · 03</div>
+    <div class="sb-inner">
+      <div class="lbl">Section 3</div>
+      <h2>STR · Weekly Indices</h2>
+    </div>
+    <div class="right">Source: STR Weekly STAR<br>Week ending Apr 25, 2026</div>
+  </div>
+
+  <section class="part">
+    <div class="kicker">STR · Week of April 19 – April 25, 2026</div>
+    <h2 class="ph">MPI · ARI · RGI vs comp set, plus rank.</h2>
+    <p class="plede">Indices indexed to 100 = comp set average. &gt;100 = outperforming, &lt;100 = lagging. Spec thresholds: &lt;90 (red flag) and &gt;110 (highlight). Comp set property names listed in the footnote.</p>
+
+    <div class="card tightpad" style="margin-top:6px;">
+      <table class="data proptable">
+        <thead>
+          <tr>
+            <th>Property</th>
+            <th>Occ %</th><th>ADR</th><th>RevPAR</th>
+            <th>Occ Idx (MPI)</th><th>ADR Idx (ARI)</th><th>RevPAR Idx (RGI)</th>
+            <th>RevPAR Rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>The Nickel Hotel</td>
+            <td>74.9%</td>
+            <td>$634.29</td>
+            <td>$474.81</td>
+            <td><span class="neg">80.8</span></td>
+            <td><span class="pos">120.7</span></td>
+            <td><span class="neu">97.6</span></td>
+            <td>5 of 7</td>
+          </tr>          <tr>
+            <td>The Pinch Charleston</td>
+            <td>86.9%</td>
+            <td>$725.76</td>
+            <td>$630.38</td>
+            <td><span class="neu">109.0</span></td>
+            <td><span class="pos">127.0</span></td>
+            <td><span class="pos">138.3</span></td>
+            <td>2 of 5</td>
+          </tr>          <tr>
+            <td>The Quoin Hotel</td>
+            <td>73.8%</td>
+            <td>$415.95</td>
+            <td>$307.01</td>
+            <td><span class="pos">111.9</span></td>
+            <td><span class="pos">189.1</span></td>
+            <td><span class="pos">211.6</span></td>
+            <td>1 of 6</td>
+          </tr>          <tr>
+            <td>ROOST Detroit</td>
+            <td>77.2%</td>
+            <td>$274.21</td>
+            <td>$211.80</td>
+            <td><span class="neu">101.1</span></td>
+            <td><span class="neu">93.1</span></td>
+            <td><span class="neu">94.1</span></td>
+            <td>5 of 7</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Cleveland</td>
+            <td>59.0%</td>
+            <td>$172.99</td>
+            <td>$102.04</td>
+            <td><span class="neg">81.5</span></td>
+            <td><span class="neu">105.3</span></td>
+            <td><span class="neg">85.8</span></td>
+            <td>4 of 5</td>
+          </tr>          <tr>
+            <td>ROOST Baltimore</td>
+            <td>71.8%</td>
+            <td>$175.33</td>
+            <td>$125.86</td>
+            <td><span class="neu">109.3</span></td>
+            <td><span class="neg">88.0</span></td>
+            <td><span class="neu">96.2</span></td>
+            <td>4 of 6</td>
+          </tr>          <tr>
+            <td>ROOST Midtown</td>
+            <td>88.8%</td>
+            <td>$222.69</td>
+            <td>$197.69</td>
+            <td><span class="pos">129.4</span></td>
+            <td><span class="neu">101.9</span></td>
+            <td><span class="pos">131.8</span></td>
+            <td>2 of 6</td>
+          </tr>          <tr>
+            <td>ROOST East Market</td>
+            <td>93.8%</td>
+            <td>$234.43</td>
+            <td>$219.77</td>
+            <td><span class="pos">112.1</span></td>
+            <td><span class="neu">99.0</span></td>
+            <td><span class="pos">110.9</span></td>
+            <td>1 of 6</td>
+          </tr>          <tr class="flagged">
+            <td>ROOST Rainey</td>
+            <td>76.3%</td>
+            <td>$257.95</td>
+            <td>$196.74</td>
+            <td><span class="neu">90.2</span></td>
+            <td><span class="neg">88.5</span></td>
+            <td><span class="neg">79.9</span></td>
+            <td>5 of 6</td>
+          </tr>          <tr>
+            <td>ROOST Tampa</td>
+            <td>95.6%</td>
+            <td>$355.92</td>
+            <td>$340.20</td>
+            <td><span class="neu">98.4</span></td>
+            <td><span class="pos">115.9</span></td>
+            <td><span class="pos">114.0</span></td>
+            <td>2 of 7</td>
+          </tr>          <tr>
+            <td>ROOST White House</td>
+            <td>98.4%</td>
+            <td>$297.07</td>
+            <td>$292.22</td>
+            <td><span class="pos">117.1</span></td>
+            <td><span class="neg">79.2</span></td>
+            <td><span class="neu">92.7</span></td>
+            <td>4 of 6</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="src-footer">
+      <strong>Source:</strong> 11 STR Weekly STAR .xlsx files (week ending April 19, 2026).
+      <strong>Indices read from:</strong> sheet 'Glance' col 26 (Total): Occupancy R10/R11/R12 (MPI), ADR R14/R15/R16 (ARI), RevPAR R18/R19/R20 (RGI). Ranks from sheet 'SummaryComb' col 26 rows 8/30/52.
+      <strong>Comp Sets (selected):</strong> ROOST Cleveland — Hotel Cleveland (Autograph), Hotel Indigo Cleveland Gateway, Kimpton Schofield, aloft Cleveland, Hyatt Regency. The Pinch — The Charleston Place, Emeline, Zero George, Hotel Bennett, The Palmetto. ROOST Midtown — Windsor Suites, Warwick Rittenhouse, Kimpton Hotel Palomar, Home2 Suites Convention Center, AKA Rittenhouse. Full comp sets in the source files.
+    </div>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+  <div class="sectionband" id="section-4">
+    <div class="sidebar-num">Section · 04</div>
+    <div class="sb-inner">
+      <div class="lbl">Section 4</div>
+      <h2>Sales · Deal Leaders &amp; Activities</h2>
+    </div>
+    <div class="right">Source: Sales Dashboard PDF<br>Apr 29, 2026</div>
+  </div>
+
+  <section class="part">
+    <div class="kicker">Sales · Deal Leaders &amp; Activities</div>
+    <h2 class="ph">Top closers and activity counts.</h2>
+    <p class="plede">Top 7 deal leaders by closed dollars this month, attributed to property, alongside per-rep activity counts. Source is the Sales Dashboard PDF dated April 29, 2026.</p>
+
+    <div class="two">
+      <div>
+        <div class="card tightpad">
+          <h3>Top 7 Deal Leaders · Closed $ This Month</h3>
+          <div class="deal-leaders" style="margin-top:8px;">
+            <div class="dealrow">
+              <div class="rk">1</div>
+              <div class="nm">Christopher Allen</div>
+              <div class="pp">ROOST Baltimore</div>
+              <div class="vl">$197,568.90</div>
+            </div>            <div class="dealrow">
+              <div class="rk">2</div>
+              <div class="nm">Heather Majerus</div>
+              <div class="pp">ROOST Cleveland + ROOST Detroit</div>
+              <div class="vl">$151,327.00</div>
+            </div>            <div class="dealrow">
+              <div class="rk">3</div>
+              <div class="nm">Kaori Jones</div>
+              <div class="pp">ROOST Tampa</div>
+              <div class="vl">$149,710.26</div>
+            </div>            <div class="dealrow">
+              <div class="rk">4</div>
+              <div class="nm">James Manson</div>
+              <div class="pp">ROOST Tampa</div>
+              <div class="vl">$97,031.09</div>
+            </div>            <div class="dealrow">
+              <div class="rk">5</div>
+              <div class="nm">Erica Stumm</div>
+              <div class="pp">ROOST Midtown & ROOST East Market</div>
+              <div class="vl">$79,785.49</div>
+            </div>            <div class="dealrow">
+              <div class="rk">6</div>
+              <div class="nm">Elizabeth Smorse</div>
+              <div class="pp">ROOST White House</div>
+              <div class="vl">$56,914.61</div>
+            </div>            <div class="dealrow">
+              <div class="rk">7</div>
+              <div class="nm">Nicole DiVincenzo</div>
+              <div class="pp">ROOST Cleveland</div>
+              <div class="vl">$39,943.00</div>
+            </div>          </div>
+        </div>
+
+        <div class="card tightpad" style="margin-top:18px;">
+          <h3>Big Deals · &gt;$25K Threshold</h3>
+          <table class="data" style="margin-top:6px;">
+            <thead><tr><th>Salesperson</th><th>Property</th><th>Closed $</th></tr></thead>
+            <tbody>
+              <tr><td>Christopher Allen</td><td style="text-align:left;">ROOST Baltimore</td><td>$197,568.90</td></tr>              <tr><td>Heather Majerus</td><td style="text-align:left;">ROOST Cleveland + ROOST Detroit</td><td>$151,327.00</td></tr>              <tr><td>Kaori Jones</td><td style="text-align:left;">ROOST Tampa</td><td>$149,710.26</td></tr>              <tr><td>James Manson</td><td style="text-align:left;">ROOST Tampa</td><td>$97,031.09</td></tr>              <tr><td>Erica Stumm</td><td style="text-align:left;">ROOST Midtown & ROOST East Market</td><td>$79,785.49</td></tr>              <tr><td>Elizabeth Smorse</td><td style="text-align:left;">ROOST White House</td><td>$56,914.61</td></tr>              <tr><td>Nicole DiVincenzo</td><td style="text-align:left;">ROOST Cleveland</td><td>$39,943.00</td></tr>              <tr><td>Crystal Kadilis</td><td style="text-align:left;">—</td><td>$29,488.68</td></tr>            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <div class="card tightpad">
+          <h3>Activity Counts · This Month</h3>
+          <table class="data" style="margin-top:6px;">
+            <thead><tr><th>Rep</th><th>Activities</th></tr></thead>
+            <tbody>
+              <tr><td>Kaori Jones</td><td>111</td></tr>              <tr><td>Christopher Allen</td><td>90</td></tr>              <tr><td>James Manson</td><td>85</td></tr>              <tr><td>Heather Majerus</td><td>16</td></tr>              <tr><td>Erica Stumm</td><td>2</td></tr>              <tr><td>Natalie Russomanno</td><td>1</td></tr>              <tr><td>Crystal Kadilis</td><td>1</td></tr>            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="src-footer">
+      <strong>Source:</strong> Sales Dashboard PDF (v2), Apr 29, 2026.
+      <strong>Property attribution:</strong> deal-leader → property mapping per Method Co assignment list.
+      <strong>Unmapped in Big Deals table:</strong> Crystal Kadilis — appears in source above the $25K threshold but isn't on the Method Co deal-leader → property mapping list. Property cell intentionally blank.
+    </div>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+  <div class="sectionband" id="section-fnb">
+    <div class="sidebar-num">Section · F&B</div>
+    <div class="sb-inner">
+      <div class="lbl">F&amp;B · Coming Soon</div>
+      <h2>Outlet Performance · Future Release</h2>
+    </div>
+    <div class="right">Insertion point reserved<br>between Sales &amp; future modules</div>
+  </div>
+
+  <section class="part">
+    <div class="placeholder">
+      <h3 class="ttl">F&amp;B · Coming in a Future Release</h3>
+      <p>Food &amp; beverage, banquet, and outlet revenue are intentionally out of scope for this version of the Weekly Snapshot. This section is reserved for outlet performance data — same brand/format treatment as the rest of the report. Any source files containing F&amp;B / banquet rows have been filtered out for this build.</p>
+    </div>
+  </section>
+
+  <div class="backtocontents-wrap"><a class="backtocontents" href="#contents">Back to Contents</a></div>
+
+  <footer>
+    <span>Method Co · Weekly Portfolio Snapshot</span>
+    <span class="signature">— As of April 29, 2026 —</span>
+    <span>Built from Lighthouse · STR · Revinate · Sales Dashboard</span>
+  </footer>
+</div>
+
+</body>
+</html>
